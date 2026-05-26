@@ -1,0 +1,68 @@
+attendance_system/
+│
+├── index.php
+├── login.php
+├── logout.php
+├── kiosk.php
+│
+├── config/
+│   └── db.php
+│
+├── includes/
+│   ├── auth.php
+│   ├── header.php
+│   ├── sidebar_admin.php
+│   ├── sidebar_teacher.php
+│   ├── footer.php
+│   ├── functions.php
+│   └── csrf.php
+│
+├── api/
+│   ├── process_rfid.php
+│   ├── auto_timeout.php
+│   └── get_kiosk_status.php
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── manage_teachers.php
+│   ├── manage_students.php
+│   ├── manage_year_levels.php
+│   ├── manage_sections.php
+│   ├── manage_advisory.php
+│   ├── teacher_attendance.php
+│   ├── student_attendance.php
+│   ├── attendance_report.php
+│   ├── print_attendance.php
+│   └── profile.php
+│
+├── teacher/
+│   ├── dashboard.php
+│   ├── manage_students.php
+│   ├── student_list.php
+│   ├── attendance.php
+│   ├── attendance_report.php
+│   ├── print_attendance.php
+│   └── profile.php
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── admin.css
+│   │   ├── teacher.css
+│   │   └── kiosk.css
+│   │
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── kiosk.js
+│   │   └── alerts.js
+│   │
+│   ├── images/
+│   │   ├── logo.png
+│   │   ├── default-student.png
+│   │   └── default-user.png
+│   │
+│   └── uploads/
+│       └── students/
+│
+└── database/
+    └── attendance_system.sql
